@@ -12,7 +12,9 @@ Interactive multi-step wizard framework and Pi extension for guided setup, onboa
 
 ## Status
 
-This repository is being prepared for public open-source release. The current focus is:
+[![npm version](https://img.shields.io/npm/v/pi-wizard)](https://www.npmjs.com/package/pi-wizard)
+
+Published on [npm](https://www.npmjs.com/package/pi-wizard). The current focus is:
 
 - stable public API surface
 - safer handling of sensitive values
@@ -36,15 +38,23 @@ This repository is being prepared for public open-source release. The current fo
 
 ## Installation
 
-### In Pi
+### As a Pi extension
 
 ```bash
 pi install pi-wizard
 ```
 
+### As an npm dependency
+
+```bash
+npm install pi-wizard
+```
+
 ### For local development
 
 ```bash
+git clone https://github.com/tombensim/pi-wizard.git
+cd pi-wizard
 npm install
 npm run typecheck
 npm run build

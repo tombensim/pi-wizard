@@ -1,10 +1,31 @@
 # Install as a Pi extension
 
-This repository can be installed into Pi directly from GitHub.
+`pi-wizard` is available on [npm](https://www.npmjs.com/package/pi-wizard) and can also be installed directly from GitHub.
 
 ## Prerequisites
 
 - Pi is installed and working
+
+## Install from npm (recommended)
+
+### Globally in Pi
+
+```bash
+pi install pi-wizard
+```
+
+### Only for the current project
+
+```bash
+pi install -l pi-wizard
+```
+
+## Install from GitHub
+
+If you prefer to install directly from source:
+
+### Prerequisites for GitHub install
+
 - the machine running Pi has GitHub access to `tombensim/pi-wizard`
 - for a private repository, make sure your Git credentials already work for private clones
 
@@ -15,21 +36,17 @@ gh auth status
 git ls-remote git@github.com:tombensim/pi-wizard.git
 ```
 
-## Install globally in Pi
+### Globally in Pi
 
 ```bash
 pi install git:github.com/tombensim/pi-wizard
 ```
 
-This makes the extension available in Pi generally.
-
-## Install only for the current project
+### Only for the current project
 
 ```bash
 pi install -l git:github.com/tombensim/pi-wizard
 ```
-
-Use this when you want the package enabled only in the current workspace.
 
 ## Verify the package is installed
 
